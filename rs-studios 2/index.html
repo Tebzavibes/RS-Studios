@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RS Studios | Recording &amp; Music Production in Monument Park, Pretoria</title>
+  <meta name="description" content="RS Studios in Monument Park, Pretoria offers a live room for choirs, vocal and instrument booths, podcast recording, and experienced music production.">
+  <meta name="theme-color" content="#0b0a08">
+  <link rel="icon" href="assets/img/rs-logo.png" type="image/png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RS Studios">
+  <meta property="og:title" content="RS Studios | Music Production in Monument Park, Pretoria">
+  <meta property="og:description" content="Live room, vocal and instrument booths, control room, and podcast production in Monument Park, Pretoria.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Instrument+Sans:wght@400;500;600&display=swap">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"LocalBusiness","name":"RS Studios","legalName":"Rian Swanepoel Productions","description":"Recording and music production studio in Monument Park, Pretoria.","telephone":"+27763151712","email":"RSStudios78@gmail.com","image":"assets/img/og.jpg","address":{"@type":"PostalAddress","streetAddress":"78 Visarend Street, Monument Park Estate","addressLocality":"Pretoria","addressRegion":"Gauteng","postalCode":"0181","addressCountry":"ZA"},"openingHours":"Mo-Fr 08:00-16:00","sameAs":["https://www.instagram.com/rs_musicstudios","https://www.tiktok.com/@rs_musicstudios","https://linktr.ee/RS_Studios_"]}
+  </script>
+</head>
+<body>
+  <!-- Fixed Scroll-Transition Background Stage -->
+  <div class="bg-stage" aria-hidden="true">
+    <div class="bg-layer is-active" style="background-image:url('assets/img/neon-logo.jpg')"></div>
+    <div class="bg-layer" style="background-image:url('assets/img/control-room.jpg')"></div>
+    <div class="bg-layer" style="background-image:url('assets/img/live-room.jpg')"></div>
+    <div class="bg-layer" style="background-image:url('assets/img/amsterdam-stage.jpg')"></div>
+    <div class="bg-layer" style="background-image:url('assets/img/lounge.jpg')"></div>
+    <div class="bg-overlay"></div>
+  </div>
+
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container inner">
+      <a class="wordmark" href="index.html#top" aria-label="RS Studios — Home">
+        <img class="wordmark-logo" src="assets/img/rs-logo.png" alt="RS Studios logo" width="160" height="94">
+        <span class="wordmark-text">RS <span>Studios</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html#studio">Studio</a></li>
+          <li><a href="index.html#team">Producers</a></li>
+          <li><a href="index.html#live">Stage Work</a></li>
+          <li><a href="index.html#music">Releases</a></li>
+          <li><a href="index.html#book">Book</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm" href="index.html#book">Book a Session</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" data-bg-index="0">
+      <div class="container grid">
+        <div class="hero-copy">
+          <span class="section-kicker">Monument Park &middot; Pretoria</span>
+          <h1>A recording studio built around the people in the room.</h1>
+          <p>Equipped with a live room for large groups and choirs, isolated vocal and instrument booths, a control room, and dedicated podcast facilities.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#book">Book a Session</a>
+            <a class="btn btn--ghost" href="#studio">Explore Studio Rooms</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="media">
+            <img src="assets/img/neon-logo.jpg" width="1312" height="1600" alt="Illuminated white RS Studios neon sign mounted on a dark studio wall" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+      <div class="container reveal">
+        <dl class="facts">
+          <div><dt>Hours</dt><dd>Monday to Friday, 08:00 – 16:00</dd></div>
+          <div><dt>Location</dt><dd>78 Visarend Street, Monument Park Estate, Pretoria, 0181</dd></div>
+          <div><dt>Access</dt><dd>Convenient route from the R21 and N1</dd></div>
+          <div><dt>Security</dt><dd>Secure parking inside an enclosed estate</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="studio" data-bg-index="1">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Spaces &amp; Acoustics</span>
+          <h2>Four spaces, one address</h2>
+          <p>Select the room tailored to your session: full choirs, solo vocals, instrumental tracking, or podcast production.</p>
+        </div>
+
+        <div class="tabs reveal" data-tabs>
+          <div role="tablist" aria-label="Studio spaces">
+            <button role="tab" id="tab-live" aria-controls="panel-live" aria-selected="true">Live Room</button>
+            <button role="tab" id="tab-booths" aria-controls="panel-booths" aria-selected="false" tabindex="-1">Vocal &amp; Instrument Booths</button>
+            <button role="tab" id="tab-control" aria-controls="panel-control" aria-selected="false" tabindex="-1">Control Room</button>
+            <button role="tab" id="tab-lounge" aria-controls="panel-lounge" aria-selected="false" tabindex="-1">Designer Lounge</button>
+          </div>
+
+          <div role="tabpanel" id="panel-live" aria-labelledby="tab-live" class="room">
+            <div class="media"><img src="assets/img/live-room.jpg" width="1312" height="1600" alt="Spacious live room with black acoustic wall panels and three music stands" loading="lazy"></div>
+            <div class="room-copy">
+              <h3>Live room</h3>
+              <p>Treated acoustic space designed for choirs, ensembles, and group rehearsals or multi-person tracking.</p>
+              <ul>
+                <li>Configured for choirs, ensembles, and group vocals</li>
+                <li>Full set of music stands provided</li>
+              </ul>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-booths" aria-labelledby="tab-booths" class="room" hidden>
+            <div class="media"><img src="assets/img/vocal-booth.jpg" width="1312" height="1600" alt="Isolated vocal booth featuring a condenser microphone on a boom stand, pop filter, and music stand" loading="lazy"></div>
+            <div class="room-copy">
+              <h3>Vocal and instrument booths</h3>
+              <p>Dedicated vocal booth for lead and backing harmonies alongside an isolated instrument booth for clean, bleed-free takes.</p>
+              <ul>
+                <li>Large-diaphragm condenser microphone and pop shield</li>
+                <li>Sightline window into the control room</li>
+              </ul>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-control" aria-labelledby="tab-control" class="room" hidden>
+            <div class="media"><img src="assets/img/control-room.jpg" width="1312" height="1600" alt="Control room production desk with M-Audio 61-key MIDI keyboard, studio monitors, and booth window" loading="lazy"></div>
+            <div class="room-copy">
+              <h3>Control room</h3>
+              <p>Equipped with a custom production desk, 61-key MIDI controller, M-Audio studio monitors, and direct visual contact with performers.</p>
+              <ul>
+                <li>Direct sightline into the tracking booth</li>
+                <li>Configured for music production and podcast recording</li>
+              </ul>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-lounge" aria-labelledby="tab-lounge" class="room" hidden>
+            <div class="media"><img src="assets/img/lounge.jpg" width="1312" height="1600" alt="Studio lounge area with RS Studios neon sign on the wall and a coffee counter" loading="lazy"></div>
+            <div class="room-copy">
+              <h3>Designer lounge</h3>
+              <p>Comfortable breakaway area with refreshments counter to review takes and prepare between sessions.</p>
+              <ul>
+                <li>Seating and kitchenette counter</li>
+                <li>Adjacent to all tracking rooms</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-wrap reveal" data-carousel>
+          <h3>Around the studio</h3>
+          <div class="carousel">
+            <div class="carousel-track" tabindex="0" aria-label="Studio equipment and interior photos">
+              <figure><div class="media"><img src="assets/img/desk-keyboard.jpg" width="1312" height="1600" alt="M-Audio 61-key MIDI keyboard on the wooden studio desk" loading="lazy"></div><figcaption>61-key MIDI controller on the production desk.</figcaption></figure>
+              <figure><div class="media"><img src="assets/img/microphone.jpg" width="1312" height="1600" alt="Studio condenser microphone suspended in a metal shock mount" loading="lazy"></div><figcaption>Condenser microphone in shock mount.</figcaption></figure>
+              <figure><div class="media"><img src="assets/img/guitars.jpg" width="1312" height="1600" alt="Acoustic guitars and a banjo wall-mounted above a black upright piano" loading="lazy"></div><figcaption>Acoustic guitars, banjo, and upright piano.</figcaption></figure>
+              <figure><div class="media"><img src="assets/img/ukuleles.jpg" width="1312" height="1600" alt="Three ukuleles mounted on a mustard and white geometric accent wall" loading="lazy"></div><figcaption>Ukuleles in the studio lounge.</figcaption></figure>
+            </div>
+            <div class="carousel-controls">
+              <button class="icon-btn" type="button" data-prev aria-label="Previous studio photo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+              <button class="icon-btn" type="button" data-next aria-label="Next studio photo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="team" data-bg-index="2">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Production Team</span>
+          <h2>Meet the producers</h2>
+        </div>
+        <div class="team reveal">
+          <article class="card person">
+            <div class="media"><img src="assets/img/rian.jpg" width="504" height="1600" alt="Portrait of producer Rian Swanepoel wearing a grey velvet blazer" loading="lazy"></div>
+            <div class="person-body">
+              <p class="person-role">Producer</p>
+              <h3>Rian Swanepoel</h3>
+              <ul>
+                <li>24 years of music production experience</li>
+                <li>Over 200 theatre and revue productions produced</li>
+                <li>Award-winning revue and theatre productions across 17 years</li>
+                <li>Master of ceremonies for national competitions and pageants</li>
+                <li>Backing vocalist for Afrikaans Is Groot, Inni-Bos, and television productions</li>
+                <li>Collaborations include Droomsindroom, Mirandi, Corlea Botha, Joshua na die Re&euml;n, and Monique Steyn</li>
+              </ul>
+              <a class="btn btn--ghost btn--sm" href="tel:+27763151712" aria-label="Call Rian Swanepoel on 076 315 1712">Call Rian: 076 315 1712</a>
+            </div>
+          </article>
+
+          <article class="card person">
+            <div class="media"><img src="assets/img/tamlyn.jpg" width="496" height="1600" alt="Portrait of assistant producer Tamlyn Wessels smiling" loading="lazy"></div>
+            <div class="person-body">
+              <p class="person-role">Assistant Producer</p>
+              <h3>Tamlyn Wessels</h3>
+              <ul>
+                <li>Songwriter, vocalist, and live performer</li>
+                <li>Independent recording artist</li>
+                <li>Ukulele coach</li>
+                <li>Motivational speaker</li>
+              </ul>
+              <a class="btn btn--ghost btn--sm" href="tel:+27780345952" aria-label="Call Tamlyn Wessels on 078 034 5952">Call Tamlyn: 078 034 5952</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="live" data-bg-index="3">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Live Productions</span>
+          <h2>Work beyond the studio</h2>
+          <p>Theuns Jordaan Tribute Show in Amsterdam (August 2025).</p>
+        </div>
+        <div class="live reveal">
+          <div class="media"><img src="assets/img/amsterdam-duo.jpg" width="1600" height="1548" alt="Vocalists performing live on stage during the Amsterdam tribute concert" loading="lazy"></div>
+          <div class="media"><img src="assets/img/amsterdam-stage.jpg" width="1600" height="1548" alt="Full band performing under blue stage lighting in Amsterdam" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="music" data-bg-index="4">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Featured Productions</span>
+          <h2>Listen to recent releases</h2>
+        </div>
+        <div class="videos reveal">
+          <a class="video" href="https://www.youtube.com/watch?v=6q7N3RP3YBs" target="_blank" rel="noopener noreferrer" aria-label="Watch Hey Sonneblom by Droomsindroom on YouTube (opens in new tab)">
+            <div class="media"><img src="https://img.youtube.com/vi/6q7N3RP3YBs/hqdefault.jpg" width="480" height="360" alt="Music video still for Hey Sonneblom by Droomsindroom" loading="lazy"><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></div>
+            <div><strong>Hey Sonneblom</strong><br><span>Droomsindroom</span></div>
+          </a>
+          <a class="video" href="https://www.youtube.com/watch?v=cef0IGFIC-Y" target="_blank" rel="noopener noreferrer" aria-label="Watch Enigste Een by Tamlyn Wessels on YouTube (opens in new tab)">
+            <div class="media"><img src="https://img.youtube.com/vi/cef0IGFIC-Y/hqdefault.jpg" width="480" height="360" alt="Music video still for Enigste Een by Tamlyn Wessels" loading="lazy"><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></div>
+            <div><strong>Enigste Een</strong><br><span>Tamlyn Wessels</span></div>
+          </a>
+          <a class="video" href="https://www.youtube.com/watch?v=Qll8Z-R43mA" target="_blank" rel="noopener noreferrer" aria-label="Watch Klein Bietjie by Tamlyn Wessels on YouTube (opens in new tab)">
+            <div class="media"><img src="https://img.youtube.com/vi/Qll8Z-R43mA/hqdefault.jpg" width="480" height="360" alt="Music video still for Klein Bietjie by Tamlyn Wessels" loading="lazy"><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></div>
+            <div><strong>Klein Bietjie</strong><br><span>Tamlyn Wessels</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="book" data-bg-index="0">
+      <div class="container book">
+        <div class="book-info reveal">
+          <div class="section-head" style="margin-bottom:0">
+            <span class="section-kicker">Enquiries &amp; Scheduling</span>
+            <h2>Book a session</h2>
+            <p>Share your project requirements and preferred date to start a booking conversation directly with the studio.</p>
+          </div>
+          <dl>
+            <div><dt>Phone &amp; WhatsApp</dt><dd><a href="tel:+27763151712">+27 76 315 1712</a> (Rian Swanepoel)<br><a href="tel:+27780345952">+27 78 034 5952</a> (Tamlyn Wessels)</dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:RSStudios78@gmail.com">RSStudios78@gmail.com</a></dd></div>
+            <div><dt>Studio Hours</dt><dd>Monday to Friday, 08:00 – 16:00 SAST</dd></div>
+            <div><dt>Studio Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=78+Visarend+Street+Monument+Park+Pretoria+0181" target="_blank" rel="noopener noreferrer">78 Visarend Street, Monument Park Estate, Pretoria, 0181</a></dd></div>
+          </dl>
+        </div>
+
+        <form class="card form reveal" id="booking-form" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name <span aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-required="true">
+              <p class="field-error" id="name-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="contact">Phone number or email <span aria-hidden="true">*</span></label>
+              <input id="contact" name="contact" type="text" autocomplete="tel" required aria-required="true">
+              <p class="field-error" id="contact-error" role="alert"></p>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="service">Session type <span aria-hidden="true">*</span></label>
+              <select id="service" name="service" required aria-required="true">
+                <option value="">Select a session type</option>
+                <option>Vocals or single track</option>
+                <option>Choir or ensemble</option>
+                <option>Instrument recording</option>
+                <option>Podcast recording</option>
+                <option>Theatre or revue production</option>
+                <option>Other studio enquiry</option>
+              </select>
+              <p class="field-error" id="service-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="date">Preferred weekday</label>
+              <input id="date" name="date" type="date">
+              <p class="field-error" id="date-error" role="alert"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Project notes (optional)</label>
+            <textarea id="message" name="message" placeholder="Tell us about your track count, group size, or schedule."></textarea>
+          </div>
+
+          <div class="field">
+            <div class="consent-field">
+              <input id="consent" name="consent" type="checkbox" required aria-required="true">
+              <label for="consent">
+                I consent to Rian Swanepoel Productions (t/a RS Studios) processing the personal details provided above solely to respond to my booking enquiry via WhatsApp, in accordance with POPIA and the <a href="privacy-policy.html">Privacy Policy</a> and <a href="terms-and-conditions.html">Terms &amp; Conditions</a>. <span aria-hidden="true">*</span>
+              </label>
+            </div>
+            <p class="field-error" id="consent-error" role="alert"></p>
+          </div>
+
+          <p class="form-note">Data minimization: This website does not store form submissions on a database. Submitting formats your message locally in your browser and opens WhatsApp.</p>
+
+          <button class="btn btn--primary" type="submit">
+            <span class="spinner" aria-hidden="true"></span>
+            <span class="label">Send Booking Enquiry via WhatsApp</span>
+          </button>
+          <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="wordmark" href="index.html#top" aria-label="RS Studios — Home">
+            <img class="wordmark-logo" src="assets/img/rs-logo.png" alt="RS Studios logo" width="140" height="82">
+            <span class="wordmark-text">RS <span>Studios</span></span>
+          </a>
+          <p class="muted" style="margin-top:var(--s-2)">
+            <strong>Rian Swanepoel Productions</strong> (trading as RS Studios)<br>
+            78 Visarend Street, Monument Park Estate, Pretoria, 0181, Gauteng, South Africa<br>
+            Tel / WhatsApp: <a href="tel:+27763151712">+27 76 315 1712</a> &middot; Email: <a href="mailto:RSStudios78@gmail.com">RSStudios78@gmail.com</a>
+          </p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="index.html#studio">Studio Rooms</a></li>
+            <li><a href="index.html#team">Producers</a></li>
+            <li><a href="index.html#live">Stage Work</a></li>
+            <li><a href="index.html#music">Releases</a></li>
+            <li><a href="index.html#book">Book a Session</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Legal &amp; Policies</h2>
+          <ul>
+            <li><a href="privacy-policy.html">Privacy Policy (POPIA)</a></li>
+            <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+            <li><a href="cookie-policy.html">Cookie Policy</a></li>
+            <li><a href="refund-policy.html">Cancellation &amp; Refund Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Connect</h2>
+          <ul>
+            <li><a href="https://wa.me/27763151712" target="_blank" rel="noopener noreferrer">WhatsApp Rian Swanepoel</a></li>
+            <li><a href="https://www.instagram.com/rs_musicstudios" target="_blank" rel="noopener noreferrer">Instagram (@rs_musicstudios)</a></li>
+            <li><a href="https://www.tiktok.com/@rs_musicstudios" target="_blank" rel="noopener noreferrer">TikTok (@rs_musicstudios)</a></li>
+            <li><a href="https://linktr.ee/RS_Studios_" target="_blank" rel="noopener noreferrer">Linktree</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>&copy; 2026 Rian Swanepoel Productions t/a RS Studios. All rights reserved.</span>
+        <span>Operating Hours: Monday – Friday, 08:00 – 16:00 SAST &middot; No tracking cookies used on this site</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/ui.js" defer></script>
+  <script src="js/booking.js" defer></script>
+</body>
+</html>
